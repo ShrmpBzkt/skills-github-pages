@@ -1,3 +1,3 @@
 ---
-title: Welcome to my blog!
+Hello. Welcome to the online home of ShrimpCorp
 ---
